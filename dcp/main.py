@@ -10,6 +10,8 @@ from getpass import getpass
 from email.header import decode_header
 
 
+import utils.transport
+import utils.session
 def clean(text):
 	return "".join(c if c.isalnum() else "_" for c in text)
 
